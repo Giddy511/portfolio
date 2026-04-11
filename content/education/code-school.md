@@ -1,8 +1,8 @@
 ---
-school: University of Texas at Austin
-summary: Bachelor of Science in Computer Science — graduated with honors, focus on software engineering and human-computer interaction.
-startDate: 2015-08
-endDate: 2019-05
+school: Moshood Abiola Polytechnic
+summary: Computer Science
+startDate: 2023
+endDate: 2025
 tags:
   [
     "Algorithms",
