@@ -56,18 +56,18 @@ function Contact() {
             <ul className="space-y-3 text-sm text-gray-600">
               <li className="flex items-center gap-2">
                 <Mail size={14} className="text-gray-400" />
-                alex@example.com
+                giddy986@gmail.com
               </li>
               <li className="flex items-center gap-2">
                 <MapPin size={14} className="text-gray-400" />
-                San Francisco, CA (remote-friendly)
+                Abeokuta, Ogun State, Nigeria (remote-friendly)
               </li>
             </ul>
           </div>
           <div>
             <h2 className="font-semibold text-gray-900 mb-3">Availability</h2>
             <p className="text-sm text-gray-600 leading-relaxed">
-              Currently accepting new projects. Typical turnaround for a scoping call is 2–3 business days.
+              Currently accepting new projects. Typical turnaround for a scoping call is every business days.
             </p>
           </div>
         </aside>
