@@ -14,7 +14,7 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'Alex Morgan — Full-Stack Developer',
+        title: 'Gideon Shaibu — Full-Stack Developer',
       },
     ],
   }),
