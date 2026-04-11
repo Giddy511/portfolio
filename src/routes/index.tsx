@@ -42,10 +42,10 @@ function Home() {
               Available for new projects
             </Badge>
             <h1 className="text-5xl font-bold leading-tight">
-              Hi, I'm Alex Morgan
+              Hi, I'm Gideon Shaibu
             </h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Full-stack developer with 6+ years building fast, accessible, and
+              Full-stack developer with 3+ years building fast, accessible, and
               revenue-generating web applications for startups and growing
               businesses.
             </p>
