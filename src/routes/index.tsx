@@ -66,8 +66,8 @@ function Home() {
           </div>
           <div className="shrink-0">
             <img
-              src="/headshot-on-white.jpg"
-              alt="Alex Morgan"
+              src="/giddy.jpg"
+              alt="Gideon"
               className="w-52 h-60 rounded-3xl object-cover shadow-2xl border-4 border-white/10"
             />
           </div>
