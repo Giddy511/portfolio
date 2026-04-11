@@ -25,7 +25,7 @@ function Resume() {
             <h1 className="text-4xl font-bold text-gray-900 mb-2">Resume</h1>
             <p className="text-gray-600 flex items-center gap-1.5">
               <MapPin size={14} className="text-gray-400" />
-              San Francisco, CA — open to remote
+              Abeokuta, Ogun State, Nigeria — open to remote
             </p>
           </div>
           <Link
@@ -47,24 +47,23 @@ function Resume() {
           <CardContent>
             <div className="flex flex-col sm:flex-row items-start gap-8">
               <img
-                src="/headshot-on-white.jpg"
-                alt="Alex Morgan"
+                src="/giddy.jpg"
+                alt="Gideon"
                 className="w-36 h-44 rounded-2xl object-cover shrink-0"
               />
               <div className="space-y-4">
                 <p className="leading-relaxed text-gray-700">
-                  Full-stack developer with 6+ years of experience turning
+                  Full-stack developer with 3+ years of experience turning
                   product ideas into production-grade web applications. Equally
                   comfortable in a React component tree and a PostgreSQL query
                   planner.
                 </p>
                 <p className="leading-relaxed text-gray-700">
-                  Previously at Brightwave Technologies (enterprise SaaS) and
-                  Nexus Digital Agency (20+ client projects). Available for
+                  Available for
                   freelance contracts and long-term consulting engagements.
                 </p>
                 <div className="flex flex-wrap gap-2 pt-1">
-                  {['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'AWS', 'Next.js', 'GraphQL', 'Tailwind CSS'].map(
+                  {['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'AWS', 'Next.js', 'MySql', 'Tailwind CSS', 'Html', 'Flask', 'PHP'].map(
                     (skill) => (
                       <Badge key={skill} variant="outline">
                         {skill}
